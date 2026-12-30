@@ -7,43 +7,58 @@
  
 <p align="center">
   <a href="mailto:ms.anuradha06@gmail.com"><img src="https://img.shields.io/badge/Email-ms.anuradha06@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE-USERNAME"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
-  <a href="https://github.com/YOUR-GITHUB-USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/anuradha-m-s-16420a359"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/codezilla3438"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
+  <a href="https://github.com/CodeZilla740"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
  
 ---
  
 ## 🙋‍♀️ About Me
  
-I build things where **AI meets everyday problems** — healthcare queues, accessibility, supply chains, safety. I learn by shipping, breaking things, and shipping again.
+I'm a Computer Science & Engineering student working in **AI and machine learning** — with a focus on **Generative AI, LLMs and Agentic AI**. I like building things end to end: from the model that makes a prediction to the product people actually use.
  
-- 🔭 Currently building **QueueLess** — a real-time clinic queue system with ML wait-time prediction
-- 🌱 Learning **Generative AI, LLMs and Agentic AI** — building with LLM APIs, embeddings and tool-using agents
-- 💬 Ask me about **Python, React, Node.js or machine learning**
-- ⚡ Fun fact: I sketch and travel when I'm not debugging
+- 🧠 Interested in **Generative AI, LLMs and Agentic AI**
+- 🤖 Drawn to **machine learning, NLP and transformers**
+- 🎨 Off the clock: sketching and travelling
  
 ---
  
 ## 🛠️ Tech Stack
  
-<p align="center">
+**Languages**
+ 
+<p>
   <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,sql" />
 </p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,nodejs,express" />
+ 
+**Frontend**
+ 
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap" />
 </p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,git,github" />
+ 
+**Backend & Databases**
+ 
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,redis" />
 </p>
-<p align="center">
+ 
+**AI / ML**
+ 
+<p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square" />
   <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+</p>
+ 
+**Tools**
+ 
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
  
 ---
