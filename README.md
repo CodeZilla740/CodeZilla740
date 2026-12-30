@@ -75,11 +75,10 @@ I started with web development and have been moving steadily toward AI. These da
 **DevOps**
  
 <p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg)" />
   ·
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-  ·
-  <img src="https://img.shields.io/badge/CI%2FCD-30363d?style=flat-square&labelColor=30363d" />
+  <img src="[https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://github.com/tandpfun/skill-icons/raw/main/icons/GithubActions-Dark.svg)" />
+  
 </p>
  
 ---
