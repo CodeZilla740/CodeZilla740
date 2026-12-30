@@ -82,10 +82,10 @@ I started with web development and have been moving steadily toward AI. These da
  
 ## 📊 GitHub Stats
  
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=CodeZilla740&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeZilla740&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
+</p> -->
  
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=CodeZilla740&theme=tokyonight&hide_border=true" />
