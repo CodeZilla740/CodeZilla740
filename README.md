@@ -73,12 +73,11 @@ I started with web development and have been moving steadily toward AI. These da
 </p>
 
 **DevOps**
- 
+
 <p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  ·
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-</p>
+ <img src="https://skillicons.dev/icons?i=Docker,GithubActions-Dark" />
+</p> 
+ 
 ---
  
 ## 📊 GitHub Stats
