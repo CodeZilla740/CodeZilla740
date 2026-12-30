@@ -16,12 +16,8 @@
  
 ## 🙋‍♀️ About Me
  
-I'm a Computer Science & Engineering student working in **AI and machine learning** — with a focus on **Generative AI, LLMs and Agentic AI**. I like building things end to end: from the model that makes a prediction to the product people actually use.
- 
-- 🧠 Interested in **Generative AI, LLMs and Agentic AI**
-- 🤖 Drawn to **machine learning, NLP and transformers**
-- 🎨 Off the clock: sketching and travelling
- 
+I'm a Computer Science & Engineering student with a deep interest in Generative AI, LLMs and Agentic AI — the space where language models stop being chat windows and start becoming systems that reason, use tools and take action. I like building things end to end: from the model that makes a prediction to the product people actually use.
+
 ---
  
 ## 🛠️ Tech Stack
