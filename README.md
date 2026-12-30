@@ -75,7 +75,7 @@ I started with web development and have been moving steadily toward AI. These da
 **DevOps**
 
 <p>
- <img src="https://skillicons.dev/icons?i=Docker,GithubActions-Dark" />
+ <img src="https://skillicons.dev/icons?i=docker,githubactions" />
 </p> 
  
 ---
