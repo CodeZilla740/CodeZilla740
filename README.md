@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Anuradha M S 👋</h1>
  
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=CS+%26+Engineering+Student;AI%2FML+Enthusiast;Building+QueueLess+%E2%80%94+ML+wait-time+prediction;Learning+Generative+AI+%26+Agentic+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=CS+%26+Engineering+Student;AI%2FML+Enthusiast;Learning+Generative+AI+%26+Agentic+AI" alt="Typing SVG" />
 </p>
  
 <!-- <p align="center">
